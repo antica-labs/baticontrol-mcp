@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "antica-labs"
+  ],
+  "name": "BatiControl Engineering",
+  "description": "Construction engineering, quantity surveying, and site compliance connector for BatiControl (mcp.crh.fr): DPGF quote & 25% margin floor benchmarking, Law No. 75-1334 subcontracting clearance, PLU/BIM parcel feasibility, statutory construction warranties, and decennial insurance watch.",
+  "homepage": "https://mcp.crh.fr",
+  "remote": {
+    "transport": "streamable-http",
+    "url": "https://mcp.crh.fr/mcp"
+  }
+}

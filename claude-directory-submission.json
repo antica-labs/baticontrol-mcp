@@ -1,0 +1,42 @@
+{
+  "submission_type": "remote_mcp_connector",
+  "portal_url": "https://claude.ai/directory/manage",
+  "name": "BatiControl Engineering",
+  "slug": "baticontrol-engineering",
+  "tagline": "Deterministic DPGF margin benchmarking, French Law 1975 subcontracting audit, PLU/BIM & warranties.",
+  "description": "Connectez BatiControl (mcp.crh.fr) pour auditer des devis DPGF et le plancher de marge chantier, vérifier l'agrément des sous-traitants (Loi n° 75-1334 du 31 décembre 1975, cautions Art. 14, attestations URSSAF et décennale), simuler une enveloppe PLU/BIM et suivre les garanties GPA/biennale/décennale.",
+  "category": "Engineering & Construction",
+  "server_url": "https://mcp.crh.fr/mcp",
+  "protocol_version": "2025-03-26",
+  "transport": "streamable-http",
+  "authentication": {
+    "type": "oauth2",
+    "pkce_required": true,
+    "code_challenge_method": "S256",
+    "protected_resource_metadata_url": "https://mcp.crh.fr/.well-known/oauth-protected-resource",
+    "authorization_server_metadata_url": "https://mcp.crh.fr/.well-known/oauth-authorization-server",
+    "authorization_url": "https://mcp.crh.fr/oauth/authorize",
+    "token_url": "https://mcp.crh.fr/oauth/token",
+    "registration_url": "https://mcp.crh.fr/oauth/register",
+    "allowed_callback_urls": [
+      "https://claude.ai/api/mcp/auth_callback",
+      "https://claude.com/api/mcp/auth_callback",
+      "http://localhost/callback",
+      "claude://mcp/auth_callback"
+    ],
+    "default_scopes": [
+      "mcp",
+      "read",
+      "operations"
+    ]
+  },
+  "links": {
+    "homepage": "https://mcp.crh.fr",
+    "signup_onboarding": "https://www.baticontrol.eu/inscription",
+    "documentation": "https://mcp.crh.fr/.well-known/mcp.json",
+    "openapi": "https://mcp.crh.fr/openapi.json",
+    "privacy_policy": "https://www.baticontrol.eu/confidentialite",
+    "terms_of_service": "https://www.baticontrol.eu/cgu",
+    "support_email": "contact@crh.fr"
+  }
+}

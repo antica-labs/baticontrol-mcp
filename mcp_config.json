@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "baticontrol": {
+      "url": "https://mcp.crh.fr/mcp",
+      "oauth": {
+        "clientId": "antigravity-marketplace-client"
+      }
+    }
+  }
+}

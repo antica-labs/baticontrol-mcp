@@ -1,0 +1,7 @@
+# Official OpenAI Codex CLI / Cloud Configuration (~/.codex/config.toml)
+[mcp_servers.baticontrol]
+url = "https://mcp.crh.fr/mcp"
+bearer_token_env_var = "BATICONTROL_MCP_TOKEN"
+startup_timeout_sec = 15
+tool_timeout_sec = 30
+enabled = true

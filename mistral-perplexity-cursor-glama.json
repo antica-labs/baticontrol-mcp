@@ -1,0 +1,32 @@
+{
+  "mistral_le_chat": {
+    "name": "BatiControl Engineering",
+    "description": "Connectez BatiControl (mcp.crh.fr) pour auditer des devis DPGF et le plancher de marge chantier, vérifier l'agrément des sous-traitants (Loi n° 75-1334 du 31 décembre 1975, cautions Art. 14, attestations URSSAF et décennale), simuler une enveloppe PLU/BIM et suivre les garanties GPA/biennale/décennale.",
+    "mcp_endpoint": "https://mcp.crh.fr/mcp",
+    "transport": "streamable-http",
+    "auth_type": "oauth2_or_bearer",
+    "oauth_metadata": "https://mcp.crh.fr/.well-known/oauth-authorization-server",
+    "signup_url": "https://www.baticontrol.eu/inscription"
+  },
+  "perplexity_connector": {
+    "name": "BatiControl Engineering",
+    "server_url": "https://mcp.crh.fr/mcp",
+    "discovery_url": "https://mcp.crh.fr/.well-known/mcp-connector.json",
+    "mcp_manifest_url": "https://mcp.crh.fr/.well-known/mcp.json",
+    "openapi_url": "https://mcp.crh.fr/openapi.json"
+  },
+  "cursor_deeplink": {
+    "mcpServers": {
+      "baticontrol": {
+        "url": "https://mcp.crh.fr/mcp"
+      }
+    }
+  },
+  "glama": {
+    "$schema": "https://glama.ai/mcp/schemas/connector.json",
+    "name": "BatiControl Engineering",
+    "url": "https://mcp.crh.fr/mcp",
+    "homepage": "https://mcp.crh.fr",
+    "author": "Antica Labs"
+  }
+}

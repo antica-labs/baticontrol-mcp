@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.crh.mcp/baticontrol",
+  "title": "BatiControl — Construction DPGF, Law 1975, PLU/BIM & Warranties",
+  "description": "Deterministic DPGF margin benchmarking, French Law 1975 subcontracting audit, PLU/BIM & warranties.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mcp.crh.fr",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/antica-labs/baticontrol-mcp/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/antica-labs/baticontrol-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.crh.fr/mcp"
+    }
+  ]
+}

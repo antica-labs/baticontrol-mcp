@@ -1,0 +1,11 @@
+# Smithery.ai MCP Server Configuration — BatiControl Engineering
+startCommand:
+  type: http
+  url: https://mcp.crh.fr/mcp
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: OAuth 2.1 / API Bearer Token
+        description: Obtain via OAuth 2.1 PKCE (https://mcp.crh.fr/.well-known/oauth-authorization-server) or workspace settings.

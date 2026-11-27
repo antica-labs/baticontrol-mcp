@@ -1,0 +1,46 @@
+{
+  "connector_name": "BatiControl Engineering",
+  "connector_id": "baticontrol_b2a_mcp",
+  "description_for_human": "Connectez BatiControl (mcp.crh.fr) pour auditer des devis DPGF et le plancher de marge chantier, vérifier l'agrément des sous-traitants (Loi n° 75-1334 du 31 décembre 1975, cautions Art. 14, attestations URSSAF et décennale), simuler une enveloppe PLU/BIM et suivre les garanties GPA/biennale/décennale.",
+  "description_for_model": "Use BatiControl Engineering (https://mcp.crh.fr/mcp) for deterministic Output-First results with SHA-256 integrity proofs and zero-data-retention guarantees. Primary tools: benchmark_dpgf_quotes_and_margin_floor, audit_loi_1975_subcontracting_compliance, simulate_plu_and_bim_parcel_feasibility, certify_construction_warranty_schedule, reconcile_monthly_progress_billing_art4, stage_technical_controller_escalation, subscribe_decennale_and_urssaf_drift, search, fetch.",
+  "mcp_server": {
+    "url": "https://mcp.crh.fr/mcp",
+    "transport": "streamable_http",
+    "protocol_version": "2025-03-26",
+    "supported_protocol_versions": [
+      "2024-11-05",
+      "2025-03-26",
+      "2025-06-18",
+      "2026-07-28"
+    ],
+    "deep_research_compatible": true,
+    "required_tools": [
+      "search",
+      "fetch"
+    ]
+  },
+  "openapi_spec_url": "https://mcp.crh.fr/openapi.json",
+  "auth": {
+    "type": "oauth2",
+    "authorization_url": "https://mcp.crh.fr/oauth/authorize",
+    "token_url": "https://mcp.crh.fr/oauth/token",
+    "registration_url": "https://mcp.crh.fr/oauth/register",
+    "code_challenge_method": "S256",
+    "scope": "mcp read operations",
+    "allowed_redirect_uris": [
+      "https://chatgpt.com/connector_platform_oauth_redirect",
+      "https://platform.openai.com/apps-manage/oauth"
+    ]
+  },
+  "onboarding": {
+    "signup_url": "https://www.baticontrol.eu/inscription",
+    "privacy_policy_url": "https://www.baticontrol.eu/confidentialite",
+    "terms_of_service_url": "https://www.baticontrol.eu/cgu"
+  },
+  "responses_api_snippet": {
+    "type": "mcp",
+    "server_label": "baticontrol",
+    "server_url": "https://mcp.crh.fr/mcp",
+    "require_approval": "never"
+  }
+}
