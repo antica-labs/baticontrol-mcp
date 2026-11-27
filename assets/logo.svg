@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="BC">
-  <rect width="128" height="128" rx="20" fill="#0B131E"/>
-  <rect x="10" y="10" width="108" height="108" rx="14" fill="none" stroke="#007A85" stroke-width="2.5"/>
-  <circle cx="64" cy="64" r="34" fill="none" stroke="#007A85" stroke-width="2"/>
-  <text x="64" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="600" fill="#FFFFFF" letter-spacing="2">BC</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="BatiControl">
+  <title>BatiControl</title>
+  <rect width="64" height="64" fill="#0B131E"/>
+  <path fill="#008C99" fill-rule="evenodd" d="M12.3 32.2L23.0 24.5V13.6H29.0V20.2L41.9 11.0L53.5 29.2H47.8V51.9L35.8 51.4V32.3H24.7L30.2 35.8V51.5Q19.5 53.1 15.0 55.9V32.2Z"/>
+  <rect x="12" y="54" width="40" height="2" fill="#22D3EE"/>
 </svg>
