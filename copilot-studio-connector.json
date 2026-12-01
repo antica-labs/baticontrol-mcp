@@ -1,0 +1,99 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "BatiControl Engineering",
+    "description": "Construction engineering, quantity surveying, and site compliance connector for BatiControl (mcp.crh.fr): DPGF quote & 25% margin floor benchmarking, Law No. 75-1334 subcontracting clearance, PLU/BIM parcel feasibility, statutory construction warranties, and decennial insurance watch.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Antica Labs",
+      "url": "https://www.baticontrol.eu/contact",
+      "email": "contact@crh.fr"
+    },
+    "x-logo": {
+      "url": "https://raw.githubusercontent.com/antica-labs/baticontrol-mcp/main/assets/logo.png",
+      "backgroundColor": "#0B131E"
+    }
+  },
+  "host": "mcp.crh.fr",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json",
+    "text/event-stream"
+  ],
+  "paths": {
+    "/mcp": {
+      "post": {
+        "summary": "BatiControl Engineering Remote MCP Server",
+        "description": "Deterministic DPGF margin benchmarking, French Law 1975 subcontracting audit, PLU/BIM & warranties.",
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeMCP",
+        "responses": {
+          "200": {
+            "description": "Streamable HTTP MCP JSON-RPC response"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {},
+  "parameters": {},
+  "responses": {},
+  "securityDefinitions": {
+    "oauth2-auth": {
+      "type": "oauth2",
+      "flow": "accessCode",
+      "authorizationUrl": "https://mcp.crh.fr/oauth/authorize",
+      "tokenUrl": "https://mcp.crh.fr/oauth/token",
+      "scopes": {
+        "mcp:read": "mcp:read",
+        "mcp:simulate": "mcp:simulate",
+        "mcp:write": "mcp:write",
+        "mcp:spend:auto": "mcp:spend:auto",
+        "mcp:mutate:fiduciary": "mcp:mutate:fiduciary"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2-auth": [
+        "mcp:read",
+        "mcp:simulate",
+        "mcp:write",
+        "mcp:spend:auto",
+        "mcp:mutate:fiduciary"
+      ]
+    }
+  ],
+  "tags": [],
+  "x-logo": "https://raw.githubusercontent.com/antica-labs/baticontrol-mcp/main/assets/logo.png",
+  "x-support-email": "contact@crh.fr",
+  "x-icon-brand-color": "#0B131E",
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://mcp.crh.fr"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://www.baticontrol.eu/confidentialite"
+    },
+    {
+      "propertyName": "Terms of service",
+      "propertyValue": "https://www.baticontrol.eu/cgu"
+    },
+    {
+      "propertyName": "Support email",
+      "propertyValue": "contact@crh.fr"
+    },
+    {
+      "propertyName": "Logo URL",
+      "propertyValue": "https://raw.githubusercontent.com/antica-labs/baticontrol-mcp/main/assets/logo.png"
+    }
+  ]
+}

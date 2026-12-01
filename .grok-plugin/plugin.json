@@ -1,0 +1,24 @@
+{
+  "name": "baticontrol-engineering",
+  "version": "1.0.0",
+  "description": "Construction engineering, quantity surveying, and site compliance connector for BatiControl (mcp.crh.fr): DPGF quote & 25% margin floor benchmarking, Law No. 75-1334 subcontracting clearance, PLU/BIM parcel feasibility, statutory construction warranties, and decennial insurance watch.",
+  "author": {
+    "name": "Antica Labs",
+    "email": "contact@crh.fr",
+    "url": "https://mcp.crh.fr"
+  },
+  "homepage": "https://mcp.crh.fr",
+  "repository": "https://github.com/antica-labs/baticontrol-mcp",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "bim",
+    "dpgf",
+    "engineering",
+    "subcontracting",
+    "real-estate",
+    "plu",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

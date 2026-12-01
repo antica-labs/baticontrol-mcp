@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "baticontrol": {
+      "type": "http",
+      "url": "https://mcp.crh.fr/mcp"
+    }
+  }
+}
